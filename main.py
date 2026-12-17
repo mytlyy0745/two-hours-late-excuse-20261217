@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the entry line for make.fun bounty u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3."""
 
-ENTRY = 'Sorry boss, my alarm rang, I negotiated a two-hour extension with my pillow; it bargains harder than any vendor. It won. Coming now!'
+ENTRY = 'Sorry boss, my alarm rang at seven, I snoozed once, and my pillow negotiated a two-hour extension; it bargains harder than you. Coming now!'
 CAP = 180
 MAX_WORDS = 25
 
