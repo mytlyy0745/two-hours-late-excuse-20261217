@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/mytlyy0745/two-hours-late-excuse-20261217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 [![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/mytlyy0745/two-hours-late-excuse-20261217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
-> Sorry boss, alarm went off, I negotiated a two-hour extension with my pillow; it drives a harder bargain than our vendors. It won. Coming now!
+> Sorry boss, my alarm rang, I negotiated a two-hour extension with my pillow; it bargains harder than any vendor. It won. Coming now!
 
-143 characters including the trailing newline (cap 180), 25 words.
+133 characters including the trailing newline (cap 180), 23 words.
 
 ## How to run
 
