@@ -1,7 +1,20 @@
 #!/usr/bin/env python3
-"""Write the entry line for make.fun bounty u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3."""
+"""Two Hours Late, One Perfect Excuse — entry writer.
 
-ENTRY = 'Sorry boss, my alarm rang at seven, I snoozed once, and my pillow negotiated a two-hour extension; it bargains harder than you. Coming now!'
+Joke structure, revised draft:
+- Open with a direct apology to the boss so the stakes are clear.
+- Revision: three alarms prove he genuinely tried to wake up,
+  which makes the failure funnier than one lazy snooze.
+- Escalate further: the alarms unionize and demand weekends,
+  turning a bedroom mishap into a tiny labour dispute.
+- The pillow then signs their two-hour extension like management
+  caving to a strike, so the delay has an official paper trail.
+- Close outnumbered and coming now: defeated, but finally moving.
+That escalation chain — effort, revolt, signed extension —
+is tighter and more visual than a single bargaining pillow.
+"""
+
+ENTRY = "Sorry boss, I set three alarms; all three unionized, demanded weekends, and my pillow signed their two-hour extension. I'm coming now, outnumbered!"
 CAP = 180
 MAX_WORDS = 25
 
